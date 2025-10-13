@@ -9,7 +9,7 @@
 
 # 👋 &nbsp;Hi there
 
-I'm a final-year Computer Science student at NTU (GPA: 4.41) and **AI & Full-stack Developer Intern** at Synapxe. 
+I'm a final-year Computer Science student at NTU and **Software Engineer Intern** at Openspace Capital. 
 
 I'm passionate about building production-ready systems that tackle real-world challenges, specializing in combining AI with robust backend architecture to create scalable, impactful solutions. Feel free to check out my work!
 
@@ -19,12 +19,12 @@ I'm passionate about building production-ready systems that tackle real-world ch
 
 ## 👇 &nbsp;Current projects
 
-I'm currently working on **HealthHub AI** at Synapxe - building production-ready healthcare AI systems with FastAPI and Microsoft's Semantic Kernel with multi-lingual voice capabilities!
+I'm currently working on building production cloud infrastructure (on GCP!), ETL pipelines, and backend systems supporting investment operations and portfolio company analytics.
 
 On the learning side, I'm exploring:
 
 - **Spring Boot** - Getting deeper into enterprise Java development and microservices architecture
-- **Kubernetes** - Diving deeper into container orchestration for scalable deployments  
+- **Kubernetes** (on GKE) - Diving deeper into container orchestration for scalable deployments
 - **Google-ADK** - Experimenting with more complex multi-agent workflows and advanced orchestration patterns
 
 &nbsp;
