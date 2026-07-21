@@ -9,7 +9,7 @@
 
 # 👋 &nbsp;Hi there
 
-I'm a final-year Computer Science student at NTU and **Software Engineer Intern** at Openspace Capital. 
+I'm an **AI and Software Engineer Intern** at Openspace Capital!
 
 I'm passionate about building production-ready systems that tackle real-world challenges, specializing in combining AI with robust backend architecture to create scalable, impactful solutions. Feel free to check out my work!
 
