@@ -4,15 +4,14 @@
 
 ![Hey there, I'm Jden. Check out my work](./readme_header.gif)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jdengoh) &nbsp; [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jdengoh28@gmail.com) &nbsp; [![GitHub followers](https://img.shields.io/github/followers/jdengoh?logo=GitHub&style=for-the-badge)](https://github.com/jdengoh) &nbsp; [![GitHub Stars](https://img.shields.io/github/stars/jdengoh?logo=github&style=for-the-badge)](https://github.com/jdengoh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jden.dev-64ffda?style=for-the-badge&logo=astro&logoColor=0a0e27)](https://jden.dev) &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jdengoh) &nbsp; [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jdengoh28@gmail.com) &nbsp; [![GitHub followers](https://img.shields.io/github/followers/jdengoh?logo=GitHub&style=for-the-badge)](https://github.com/jdengoh) &nbsp; [![GitHub Stars](https://img.shields.io/github/stars/jdengoh?logo=github&style=for-the-badge)](https://github.com/jdengoh)
 
 
 # 👋 &nbsp;Hi there
 
-I'm an **AI and Software Engineer Intern** at Openspace Capital!
+I'm an **AI and Software Engineer** at Openspace Capital!
 
 I'm passionate about building production-ready systems that tackle real-world challenges, specializing in combining AI with robust backend architecture to create scalable, impactful solutions. Feel free to check out my work!
-
 
 &nbsp;
 
@@ -23,18 +22,9 @@ I'm currently working on building production cloud infrastructure (on GCP!), ETL
 
 On the learning side, I'm exploring:
 
-- **Spring Boot** - Getting deeper into enterprise Java development and microservices architecture
 - **Kubernetes** (on GKE) - Diving deeper into container orchestration for scalable deployments
 - **Google-ADK** - Experimenting with more complex multi-agent workflows and advanced orchestration patterns
-
-&nbsp;
-
-
-## 🚀 Featured projects
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=jdengoh&repo=Geobit&bg_color=0a0e27&title_color=64ffda&text_color=8892b0&icon_color=00d4aa&cache_seconds=1800)](https://github.com/jdengoh/Geobit) &nbsp; [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=jdengoh&repo=SingVentures&bg_color=0a0e27&title_color=64ffda&text_color=8892b0&icon_color=00d4aa)](https://github.com/jdengoh/SingVentures) &nbsp; [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=jdengoh&repo=my-portfolio&bg_color=0a0e27&title_color=64ffda&text_color=8892b0&icon_color=00d4aa)](https://github.com/jdengoh/my-portfolio)
-
-
+- **Agentic coding workflows** - Pairing coding agents with a tmux + Neovim (LazyVim) setup
 
 &nbsp;
 
@@ -59,7 +49,8 @@ On the learning side, I'm exploring:
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white) &nbsp;
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) &nbsp;
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) &nbsp;
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) &nbsp;
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 
 **Databases:**
 
@@ -92,6 +83,7 @@ On the learning side, I'm exploring:
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white) &nbsp;
 ![Debian](https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&logoColor=white) &nbsp;
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) &nbsp;
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) &nbsp;
 
 
 **Tools & Others:**
@@ -100,6 +92,8 @@ On the learning side, I'm exploring:
 ![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge&logo=alembic&logoColor=white) &nbsp;
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) &nbsp;
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white) &nbsp;
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white) &nbsp;
+![tmux](https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white) &nbsp;
 
 &nbsp;
 
